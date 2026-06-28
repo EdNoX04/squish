@@ -1,0 +1,27 @@
+# ── Squish repo ──
+# The backbone-network project is a SEPARATE git repo; keep it out of this one.
+backbone-network/
+
+# dependencies
+node_modules/
+**/node_modules/
+
+# build output
+dist/
+**/dist/
+.vercel/
+
+# python
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+**/.venv/
+venv/
+
+# os / editor
+.DS_Store
+*.log
+.env
+.env.*
+*.tmp
